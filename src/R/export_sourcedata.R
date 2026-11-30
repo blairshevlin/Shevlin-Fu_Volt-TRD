@@ -18,7 +18,7 @@
 # Date            Programmers                         Descriptions of Change
 # ====         ================                       ======================
 # 2026/03/19    Blair Shevlin                         wrote original code
-#
+# 2026/11/30    Blair Shevlin                         included update clinical data
 # Generates figure source data CSVs for all figures in the manuscript:
 #   Shevlin, Fu et al. - "Dopamine and serotonin predict depression relief after brain cingulate stimulation"
 #
@@ -61,7 +61,7 @@ cat(" Figure 1 Panel E...\n")
     mutate(stim = factor(stim, levels = c("Pre-Stim", "Post-Stim"))) %>%
     select(!c(O, R, P, M, O10, Oz10, R10, Rz10, P10, Pz10, M10, Mz10))
 
-  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv"))
+  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv"))
 
   ug.nt.cl <- ug.EST.Offer %>%
     pivot_longer(cols = c("Oz", "Rz", "Pz", "Mz"), names_to = "nt_metric", values_to = "nt_val") %>%

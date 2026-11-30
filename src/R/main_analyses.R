@@ -30,7 +30,7 @@
 #                                                       and (b) and stopped the multiplicity table with an error
 # 2026/11/16    Blair Shevlin                           session coded pre = -1, post = +1 in every model (was 0/1),
 #                                                       so stimulation coefficients are half the post-minus-pre difference
-#
+# 2026/11/30    Blair Shevlin                           revised using updated baseline clinical scores
 # Reproduces every statistic reported in the main text, the main and Extended Data figure legends and the
 # Methods of Shevlin, Fu et al., including the full output of the Supplementary Tables those numbers come
 # from. Analyses reported only in the Supplementary Information are in supplementary_information.R.
@@ -89,7 +89,7 @@ ug.EST.Offer = ug.EST %>%
   mutate(stim = factor(stim, levels = c("Pre-Stim","Post-Stim")))
 
 # Load clinical data
-cl.df = read.csv(clin_dir / "clinical-data_deid_07-10-25.csv")
+cl.df = read.csv(clin_dir / "clinical-data_deid_11-30-26.csv")
 
 # Load behavioral data
 rl.beh = read.csv(file = beh_dir / "rl-data_deid_07-10-25.csv")
