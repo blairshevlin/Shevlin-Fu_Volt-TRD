@@ -1,13 +1,13 @@
 "panel","level","idx","session","HDRS","HDRS_change","outcome_category","cohort","pct_change_HDRS"
-"A","subject","6","Baseline",31.25,0,"Nonresponder","PC",NA
+"A","subject","6","Baseline",29.75,0,"Nonresponder","PC",NA
 "A","subject","6","DBS",NA,NA,NA,"PC",NA
-"A","subject","6","Week 1",19,-12.25,"Nonresponder","PC",NA
-"A","subject","6","Month 1",21,-10.25,"Nonresponder","PC",NA
-"A","subject","6","Month 2",19,-12.25,"Nonresponder","PC",NA
-"A","subject","6","Month 3",7,-24.25,"Responder","PC",NA
-"A","subject","6","Month 4",9,-22.25,"Responder","PC",NA
-"A","subject","6","Month 5",20,-11.25,"Nonresponder","PC",NA
-"A","subject","6","Month 6",23,-8.25,"Nonresponder","PC",NA
+"A","subject","6","Week 1",19,-10.75,"Nonresponder","PC",NA
+"A","subject","6","Month 1",21,-8.75,"Nonresponder","PC",NA
+"A","subject","6","Month 2",19,-10.75,"Nonresponder","PC",NA
+"A","subject","6","Month 3",7,-22.75,"Responder","PC",NA
+"A","subject","6","Month 4",9,-20.75,"Responder","PC",NA
+"A","subject","6","Month 5",20,-9.75,"Nonresponder","PC",NA
+"A","subject","6","Month 6",23,-6.75,"Nonresponder","PC",NA
 "A","subject","7","Baseline",20,0,"Nonresponder","PC",NA
 "A","subject","7","DBS",NA,NA,NA,"PC",NA
 "A","subject","7","Week 1",8,-12,"Responder","PC",NA
@@ -17,15 +17,15 @@
 "A","subject","7","Month 4",7,-13,"Responder","PC",NA
 "A","subject","7","Month 5",5,-15,"Responder","PC",NA
 "A","subject","7","Month 6",4,-16,"Responder","PC",NA
-"A","subject","8","Baseline",17.67,0,"Nonresponder","PC",NA
+"A","subject","8","Baseline",17,0,"Nonresponder","PC",NA
 "A","subject","8","DBS",NA,NA,NA,"PC",NA
-"A","subject","8","Week 1",4,-13.67,"Responder","PC",NA
-"A","subject","8","Month 1",3,-14.67,"Responder","PC",NA
-"A","subject","8","Month 2",0,-17.67,"Responder","PC",NA
-"A","subject","8","Month 3",1,-16.67,"Responder","PC",NA
-"A","subject","8","Month 4",3,-14.67,"Responder","PC",NA
-"A","subject","8","Month 5",10,-7.67,"Nonresponder","PC",NA
-"A","subject","8","Month 6",3,-14.67,"Responder","PC",NA
+"A","subject","8","Week 1",4,-13,"Responder","PC",NA
+"A","subject","8","Month 1",3,-14,"Responder","PC",NA
+"A","subject","8","Month 2",0,-17,"Responder","PC",NA
+"A","subject","8","Month 3",1,-16,"Responder","PC",NA
+"A","subject","8","Month 4",3,-14,"Responder","PC",NA
+"A","subject","8","Month 5",10,-7,"Nonresponder","PC",NA
+"A","subject","8","Month 6",3,-14,"Responder","PC",NA
 "A","subject","9","Baseline",20.25,0,"Nonresponder","PC",NA
 "A","subject","9","DBS",NA,NA,NA,"PC",NA
 "A","subject","9","Week 1",3,-17.25,"Responder","PC",NA
@@ -89,15 +89,15 @@
 "A","subject","5","Month 4",2,-19.5,"Responder","RC+S",NA
 "A","subject","5","Month 5",3,-18.5,"Responder","RC+S",NA
 "A","subject","5","Month 6",2,-19.5,"Responder","RC+S",NA
-"B","subject","6","Baseline",31.25,NA,"Nonresponder","PC",0
+"B","subject","6","Baseline",29.75,NA,"Nonresponder","PC",0
 "B","subject","6","DBS",NA,NA,NA,"PC",NA
-"B","subject","6","Week 1",19,NA,"Nonresponder","PC",-0.392
-"B","subject","6","Month 1",21,NA,"Nonresponder","PC",-0.328
-"B","subject","6","Month 2",19,NA,"Nonresponder","PC",-0.392
-"B","subject","6","Month 3",7,NA,"Responder","PC",-0.776
-"B","subject","6","Month 4",9,NA,"Responder","PC",-0.712
-"B","subject","6","Month 5",20,NA,"Nonresponder","PC",-0.36
-"B","subject","6","Month 6",23,NA,"Nonresponder","PC",-0.264
+"B","subject","6","Week 1",19,NA,"Nonresponder","PC",-0.361344537815126
+"B","subject","6","Month 1",21,NA,"Nonresponder","PC",-0.294117647058824
+"B","subject","6","Month 2",19,NA,"Nonresponder","PC",-0.361344537815126
+"B","subject","6","Month 3",7,NA,"Responder","PC",-0.764705882352941
+"B","subject","6","Month 4",9,NA,"Responder","PC",-0.697478991596639
+"B","subject","6","Month 5",20,NA,"Nonresponder","PC",-0.327731092436975
+"B","subject","6","Month 6",23,NA,"Nonresponder","PC",-0.226890756302521
 "B","subject","7","Baseline",20,NA,"Nonresponder","PC",0
 "B","subject","7","DBS",NA,NA,NA,"PC",NA
 "B","subject","7","Week 1",8,NA,"Responder","PC",-0.6
@@ -107,15 +107,15 @@
 "B","subject","7","Month 4",7,NA,"Responder","PC",-0.65
 "B","subject","7","Month 5",5,NA,"Responder","PC",-0.75
 "B","subject","7","Month 6",4,NA,"Responder","PC",-0.8
-"B","subject","8","Baseline",17.67,NA,"Nonresponder","PC",0
+"B","subject","8","Baseline",17,NA,"Nonresponder","PC",0
 "B","subject","8","DBS",NA,NA,NA,"PC",NA
-"B","subject","8","Week 1",4,NA,"Responder","PC",-0.773627617430673
-"B","subject","8","Month 1",3,NA,"Responder","PC",-0.830220713073005
+"B","subject","8","Week 1",4,NA,"Responder","PC",-0.764705882352941
+"B","subject","8","Month 1",3,NA,"Responder","PC",-0.823529411764706
 "B","subject","8","Month 2",0,NA,"Responder","PC",-1
-"B","subject","8","Month 3",1,NA,"Responder","PC",-0.943406904357668
-"B","subject","8","Month 4",3,NA,"Responder","PC",-0.830220713073005
-"B","subject","8","Month 5",10,NA,"Nonresponder","PC",-0.434069043576684
-"B","subject","8","Month 6",3,NA,"Responder","PC",-0.830220713073005
+"B","subject","8","Month 3",1,NA,"Responder","PC",-0.941176470588235
+"B","subject","8","Month 4",3,NA,"Responder","PC",-0.823529411764706
+"B","subject","8","Month 5",10,NA,"Nonresponder","PC",-0.411764705882353
+"B","subject","8","Month 6",3,NA,"Responder","PC",-0.823529411764706
 "B","subject","9","Baseline",20.25,NA,"Nonresponder","PC",0
 "B","subject","9","DBS",NA,NA,NA,"PC",NA
 "B","subject","9","Week 1",3,NA,"Responder","PC",-0.851851851851852

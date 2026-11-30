@@ -21,7 +21,8 @@
 # 2025/09/23    Blair Shevlin                           wrote original code
 # 2025/11/25    Blair Shevlin                           adapted for raw model outputs
 # 2026/03/19    Blair Shevlin                           refactored to read from source data CSV
-
+# 2026/11/30    Blair Shevlin                           Updated to use updated clinical data
+#
 # Reads source data from data/figures/figureSupplement1_source_data.csv
 
 rm(list = ls())

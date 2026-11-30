@@ -18,7 +18,8 @@
 # Date            Programmers                         Descriptions of Change
 # ====         ================                       ======================
 # 2026/03/19    Blair Shevlin                         wrote original code
-# 2026/11/30    Blair Shevlin                         included update clinical data
+# 2026/11/30    Blair Shevlin                           updated to use new clinical-data_deid_11-30-26.csva
+#
 # Generates figure source data CSVs for all figures in the manuscript:
 #   Shevlin, Fu et al. - "Dopamine and serotonin predict depression relief after brain cingulate stimulation"
 #

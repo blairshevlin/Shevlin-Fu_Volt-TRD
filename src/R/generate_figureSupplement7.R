@@ -22,7 +22,7 @@
 # 2025/09/24    Blair Shevlin                           updated to generate subject-level avgs by task
 # 2026/03/19    Blair Shevlin                           refactored to read from source data CSV
 # 2026/05/06    Blair Shevlin                           Remove old panel A
-
+# 2026/11/30    Blair Shevlin                           Updated to use updated clinical data
 # Reads source data from data/figures/figure4_source_data.csv
 
 rm(list = ls())
@@ -85,7 +85,7 @@ fig.profiles.rl <-
                                "DA\u2191/5-HT\u2193" = "#d73027", "DA\u2193/5-HT\u2191" = "#f4a582"),
                     name = "Change Pattern") +
   scale_size_continuous(range = c(12, 3), name = "\u0394 HDRS-17",
-                        breaks = c(-5, -10, -15),
+                        breaks = c(-5, -10, -15, -20),
                         guide = guide_legend(title.position = "top", title.hjust = 0.5,
                                              override.aes = list(fill = "black", alpha = 0.5))) +
   labs(x = "Change in DA (\u0394DA)", y = "Change in 5-HT (\u03945-HT)") +
@@ -119,7 +119,7 @@ fig.synergy.rl <-
                                "DA\u2191/5-HT\u2193" = "#d73027", "DA\u2193/5-HT\u2191" = "#f4a582"),
                     name = "Change Pattern") +
   scale_size_continuous(range = c(12, 3), name = "\u0394 HDRS-17",
-                        breaks = c(-5, -10, -15),
+                        breaks = c(-5, -10, -15, -20),
                         guide = guide_legend(title.position = "top", title.hjust = 0.5,
                                              override.aes = list(fill = "black", alpha = 0.5))) +
   labs(x = "\u0394DA \u00d7 \u0394SE",

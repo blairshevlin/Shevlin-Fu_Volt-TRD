@@ -23,7 +23,8 @@
 # 2025/11/04    Blair Shevlin                           minor edits to finalize
 # 2025/11/14    Blair Shevlin                           split into seperate figures
 # 2026/03/19    Blair Shevlin                           refactored to read from source data CSV
-
+# 2026/11/30    Blair Shevlin                           Updated to use updated clinical data
+#
 # Reads source data from data/figures/figureSupplement4_source_data.csv
 
 rm(list = ls())
@@ -50,11 +51,11 @@ source_data$sess <- factor(source_data$sess, levels = c("Month 1", "Month 3", "M
 source_data$idx  <- factor(source_data$idx)
 
 # Split panels
-panel_A <- source_data %>% filter(panel == "A")  # RL choice vs HDRS change
-panel_B <- source_data %>% filter(panel == "B")  # RL RT vs HDRS change
-panel_C <- source_data %>% filter(panel == "C")  # UG mood vs HDRS change
+panel_A <- source_data %>% filter(panel == "A")  # RL RT vs HDRS change
+panel_B <- source_data %>% filter(panel == "B")  # RL choice vs HDRS change
+panel_C <- source_data %>% filter(panel == "C")  # UG RT vs HDRS change
 panel_D <- source_data %>% filter(panel == "D")  # UG choice vs HDRS change
-panel_E <- source_data %>% filter(panel == "E")  # UG RT vs HDRS change
+panel_E <- source_data %>% filter(panel == "E")  # UG mood vs HDRS change
 
 # stat_cor takes one label size per facet, in facet order: stars 2 pt larger than "ns" (as in Fig. 3)
 star_sizes <- function(d, ns_size) {

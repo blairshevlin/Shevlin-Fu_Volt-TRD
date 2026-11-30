@@ -18,6 +18,7 @@
 # Date            Programmers                         Descriptions of Change
 # ====         ================                       ======================
 # 2026/11/16    Blair Shevlin                          consolidated all SI analyses into one script; console output only
+# 2026/11/30    Blair Shevlin                          updated to use new clinical-data_deid_11-30-26.csv
 #
 # Section map (SI item -> section of this script -> original source)
 #   1. Supp Table 1 (participant NT change, mean (SE))         <- supplementary_analyses.R ("Table of Subject-level NT difference values")

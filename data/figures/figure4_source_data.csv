@@ -4,9 +4,9 @@
 "A","subject","3",NA,6,-17,"Remission",6.27220306790775,7.57169246612303,"UG","Both Increase",NA,NA,NA
 "A","subject","4",NA,18,-5.5,"Non-Responder",-10.2777564844981,11.2428343839977,"UG","DA↓/5-HT↑",NA,NA,NA
 "A","subject","5",NA,2,-19.5,"Remission",8.08084098023267,10.5694620901566,"UG","Both Increase",NA,NA,NA
-"A","subject","6",NA,23,-8.25,"Non-Responder",10.4284708981994,-11.2601688083417,"UG","DA↑/5-HT↓",NA,NA,NA
+"A","subject","6",NA,23,-6.75,"Non-Responder",10.4284708981994,-11.2601688083417,"UG","DA↑/5-HT↓",NA,NA,NA
 "A","subject","7",NA,4,-16,"Remission",2.11972059533521,9.65731885430615,"UG","Both Increase",NA,NA,NA
-"A","subject","8",NA,3,-14.67,"Remission",1.57046810092037,-2.08812142197411,"UG","DA↑/5-HT↓",NA,NA,NA
+"A","subject","8",NA,3,-14,"Remission",1.57046810092037,-2.08812142197411,"UG","DA↑/5-HT↓",NA,NA,NA
 "A","subject","9",NA,11,-9.25,"Non-Responder",-0.735174322765612,11.0366242636275,"UG","DA↓/5-HT↑",NA,NA,NA
 "A","subject","10",NA,8,-12.75,"Remission",10.7852070937209,10.2098810683777,"UG","Both Increase",NA,NA,NA
 "B","subject","1",NA,7,-14.5,"Remission",NA,NA,"UG","Both Increase",4.52259597814044,7,-14.5
@@ -14,8 +14,8 @@
 "B","subject","3",NA,6,-17,"Remission",NA,NA,"UG","Both Increase",47.4911927152709,6,-17
 "B","subject","4",NA,18,-5.5,"Non-Responder",NA,NA,"UG","DA↓/5-HT↑",-115.551113994271,18,-5.5
 "B","subject","5",NA,2,-19.5,"Remission",NA,NA,"UG","Both Increase",85.4101423971532,2,-19.5
-"B","subject","6",NA,23,-8.25,"Non-Responder",NA,NA,"UG","DA↑/5-HT↓",-117.426342726604,23,-8.25
+"B","subject","6",NA,23,-6.75,"Non-Responder",NA,NA,"UG","DA↑/5-HT↓",-117.426342726604,23,-6.75
 "B","subject","7",NA,4,-16,"Remission",NA,NA,"UG","Both Increase",20.4708176711917,4,-16
-"B","subject","8",NA,3,-14.67,"Remission",NA,NA,"UG","DA↑/5-HT↓",-3.27932808405882,3,-14.67
+"B","subject","8",NA,3,-14,"Remission",NA,NA,"UG","DA↑/5-HT↓",-3.27932808405882,3,-14
 "B","subject","9",NA,11,-9.25,"Non-Responder",NA,NA,"UG","DA↓/5-HT↑",-8.11384276863087,11,-9.25
 "B","subject","10",NA,8,-12.75,"Remission",NA,NA,"UG","Both Increase",110.115681724714,8,-12.75
