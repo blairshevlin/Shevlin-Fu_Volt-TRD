@@ -1,6 +1,6 @@
 # Deep Brain Stimulation and Neurotransmitter Changes in Treatment-Resistant Depression
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24206763.svg)](https://doi.org/10.5281/zenodo.24206763)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24692778.svg)](https://doi.org/10.5281/zenodo.24692778)
 
 This repository contains data and code supporting:
 
@@ -105,14 +105,14 @@ Individuals may use or adapt the code provided they follow the terms of the lice
   title = {Analysis code for ``Dopamine and serotonin predict depression relief after cingulate stimulation''},
   year = {2026},
   publisher = {Zenodo},
-  doi = {10.5281/zenodo.24206763},
-  url = {https://doi.org/10.5281/zenodo.24206763}
+  doi = {10.5281/zenodo.24692778},
+  url = {https://doi.org/10.5281/zenodo.24692778}
 }
 ```
 
 ### APA:
 ```
-Shevlin, B. R. K. (2026). Analysis code for “Dopamine and serotonin predict depression relief after cingulate stimulation”. Zenodo. https://doi.org/10.5281/zenodo.24206763
+Shevlin, B. R. K. (2026). Analysis code for “Dopamine and serotonin predict depression relief after cingulate stimulation”. Zenodo. https://doi.org/10.5281/zenodo.24692778
 ```
 
 ## License

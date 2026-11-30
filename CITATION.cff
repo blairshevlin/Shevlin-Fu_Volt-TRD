@@ -5,8 +5,8 @@ authors:
   - family-names: "Shevlin"
     given-names: "Blair R K"
     orcid: "https://orcid.org/0000-0002-5420-0046"
-doi: 10.5281/zenodo.24206763
-version: 4.0.0
-date-released: 2026-11-13
+doi: 10.5281/zenodo.24692778
+version: 4.2.0
+date-released: 2026-11-30
 license: GNU-3.0
 repository-code: "https://github.com/blairshevlin/Shevlin-Fu_Volt-TRD"
