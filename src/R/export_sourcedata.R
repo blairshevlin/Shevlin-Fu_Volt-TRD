@@ -463,7 +463,7 @@ cat("  Figure 4...\n")
     mutate(stim = factor(stim, levels = c("Pre-Stim", "Post-Stim"))) %>%
     select(!c(O, R, P, M, O10, Oz10, R10, Rz10, P10, Pz10, M10, Mz10))
 
-  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv"))
+  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv"))
 
   ug.nt.cl <- ug.EST.Offer %>%
     pivot_longer(cols = c("Oz", "Rz", "Pz", "Mz"), names_to = "nt_metric", values_to = "nt_val") %>%
@@ -579,7 +579,7 @@ cat(" Extended Figure 1...\n")
 {
   clin_dir <- here::here("data/clinical")
 
-  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv"))
+  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv"))
 
   # HDRS trajectories data
   cl.fig <- cl.df %>%
@@ -837,7 +837,7 @@ cat("  Figure Supplement 1...\n")
     mutate(nt   = factor(nt, levels = c("DA", "SE"), labels = c("DA", "5-HT")),
            stim = factor(stim, levels = c("Pre-Stim", "Post-Stim")))
 
-  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv")) %>%
+  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv")) %>%
     filter(session == "pre stim") %>%
     select(idx, HDRS)
 
@@ -1010,7 +1010,7 @@ cat("  Figure Supplement 4...\n")
   beh_dir  <- here::here("data/behavior")
   clin_dir <- here::here("data/clinical")
 
-  cl.df  <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv"))
+  cl.df  <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv"))
   rl.beh <- read.csv(file.path(beh_dir, "rl-data_deid_07-10-25.csv"))
   ug.beh <- read.csv(file.path(beh_dir, "ug-data_deid_07-10-25.csv"))
 
@@ -1289,7 +1289,7 @@ cat("  Supplementary Figure 7...\n")
     mutate(stim = factor(stim, levels = c("Pre-Stim", "Post-Stim"))) %>%
     select(!c(O, R, P, M, O10, Oz10, R10, Rz10, P10, Pz10, M10, Mz10))
 
-  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_07-10-25.csv"))
+  cl.df <- read.csv(file.path(clin_dir, "clinical-data_deid_11-30-26.csv"))
 
 
   rl.nt.cl <- rl.EST.Reward %>%

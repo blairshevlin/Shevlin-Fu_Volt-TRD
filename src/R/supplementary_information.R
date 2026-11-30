@@ -75,7 +75,7 @@ tasks.EST.alt = tasks.EST.alt %>%
             task = factor(task, levels = c("RL","UG")))
 
 # Load clinical data
-cl.df = read.csv(clin_dir / "clinical-data_deid_07-10-25.csv" )
+cl.df = read.csv(clin_dir / "clinical-data_deid_11-30-26.csv" )
 
 # Load behavioral data
 rl.beh = read.csv(file = beh_dir / "rl-data_deid_07-10-25.csv")
